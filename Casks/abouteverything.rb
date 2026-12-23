@@ -1,6 +1,6 @@
 cask "abouteverything" do
-  version "0.35.0"
-  sha256 "60bf3179339ef368ae38359a83ce5ba686c491ee3cefb038d2775e5520627494"
+  version "0.35.1"
+  sha256 "35e491697b35f777bf39c429bbff615406b1914d92af4704a7000299f85fd7b5"
 
   url "https://github.com/needleapdo0610/homebrew-tap/releases/download/v#{version}/abouteverything_#{version}_aarch64.dmg"
   name "abouteverything Beta"
